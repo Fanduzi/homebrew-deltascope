@@ -21,6 +21,8 @@ cask "deltascope" do
     skip "Auto-generated on release."
   end
 
+  depends_on macos: :monterey
+
   binary "deltascope"
 
   postflight_steps do
