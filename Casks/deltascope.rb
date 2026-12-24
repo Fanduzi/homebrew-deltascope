@@ -9,7 +9,7 @@ cask "deltascope" do
     end
     on_arm do
       url "https://github.com/Fanduzi/DeltaScope/releases/download/v#{version}/deltascope_#{version}_darwin_arm64.tar.gz"
-      sha256 "18c899b4485db419b4f29421fc3eee076105996dc186f1fb5315f5e5acfc4ced"
+      sha256 "6fcc5ff9bae7a74446ceadebdcaa680682d556b968e1f564297af4350388a0cb"
     end
   end
 
@@ -20,8 +20,6 @@ cask "deltascope" do
   livecheck do
     skip "Auto-generated on release."
   end
-
-  depends_on macos: :monterey
 
   binary "deltascope"
 
